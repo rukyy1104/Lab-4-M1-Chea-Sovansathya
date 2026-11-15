@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Pocket Ledger</string>
+    <string name="this_month_total">This month’s total</string>
+    <string name="category_spending">Spending by category</string>
+    <string name="recent_expenses">Recent expenses</string>
+    <string name="empty_title">No expenses yet</string>
+    <string name="empty_message">Tap + to add an expense.</string>
+    <string name="expense_deleted">Expense deleted</string>
+    <string name="undo">Undo</string>
+    <string name="delete">Delete</string>
+    <string name="add_expense">Add expense</string>
+    <string name="add_expense_short">＋</string>
+    <string name="amount_format">%1$s %2$s</string>
+    <string name="expense_details">%1$s • %2$s</string>
+    <string name="category_amount">%1$s — %2$s</string>
+    <string name="category_food">Food</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_bills">Bills</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_other">Other</string>
+</resources>

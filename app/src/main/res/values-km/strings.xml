@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">កំណត់ត្រាចំណាយ</string>
+    <string name="this_month_total">សរុបចំណាយខែនេះ</string>
+    <string name="category_spending">ការចំណាយតាមប្រភេទ</string>
+    <string name="recent_expenses">ការចំណាយថ្មីៗ</string>
+    <string name="empty_title">មិនទាន់មានការចំណាយទេ</string>
+    <string name="empty_message">ចុចប៊ូតុង + ដើម្បីបន្ថែមការចំណាយ។</string>
+    <string name="expense_deleted">បានលុបការចំណាយ</string>
+    <string name="undo">មិនធ្វើវិញ</string>
+    <string name="delete">លុប</string>
+    <string name="add_expense">បន្ថែមការចំណាយ</string>
+    <string name="add_expense_short">＋</string>
+    <string name="amount_format">%1$s %2$s</string>
+    <string name="expense_details">%1$s • %2$s</string>
+    <string name="category_amount">%1$s — %2$s</string>
+    <string name="category_food">អាហារ</string>
+    <string name="category_transport">ការធ្វើដំណើរ</string>
+    <string name="category_bills">វិក្កយបត្រ</string>
+    <string name="category_shopping">ការទិញទំនិញ</string>
+    <string name="category_other">ផ្សេងៗ</string>
+</resources>
