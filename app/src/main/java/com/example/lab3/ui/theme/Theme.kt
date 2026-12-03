@@ -1,45 +1,61 @@
 package com.example.lab3.ui.theme
 
-import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.LocalContext
 
-private val LightColors = lightColorScheme(
-    primary = Color(0xFF5946A7),
-    secondary = Color(0xFF625B71),
-    tertiary = Color(0xFF7D5260)
+private val DarkColorScheme = darkColorScheme(
+    primary = PureWhite,
+    onPrimary = PureBlack,
+    primaryContainer = SlateDark,
+    onPrimaryContainer = PureWhite,
+    secondary = SoftGray,
+    onSecondary = PureBlack,
+    secondaryContainer = CharcoalDark,
+    onSecondaryContainer = OffWhite,
+    tertiary = BorderGray,
+    onTertiary = PureBlack,
+    background = OffBlack,
+    onBackground = PureWhite,
+    surface = OffBlack,
+    onSurface = PureWhite,
+    surfaceVariant = CharcoalDark,
+    onSurfaceVariant = SoftGray,
+    outline = MediumGray
 )
 
-private val DarkColors = darkColorScheme(
-    primary = Color(0xFFD0BCFF),
-    secondary = Color(0xFFCCC2DC),
-    tertiary = Color(0xFFEFB8C8)
+private val LightColorScheme = lightColorScheme(
+    primary = PureBlack,
+    onPrimary = PureWhite,
+    primaryContainer = SoftGray,
+    onPrimaryContainer = PureBlack,
+    secondary = CharcoalDark,
+    onSecondary = PureWhite,
+    secondaryContainer = OffWhite,
+    onSecondaryContainer = PureBlack,
+    tertiary = MediumGray,
+    onTertiary = PureWhite,
+    background = PureWhite,
+    onBackground = PureBlack,
+    surface = PureWhite,
+    onSurface = PureBlack,
+    surfaceVariant = OffWhite,
+    onSurfaceVariant = CharcoalDark,
+    outline = BorderGray
 )
 
 @Composable
-fun LabExpenseTheme(content: @Composable () -> Unit) {
-    val dark = isSystemInDarkTheme()
-    val context = LocalContext.current
-    val colors = when {
-        Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && dark ->
-            dynamicDarkColorScheme(context)
-        Build.VERSION.SDK_INT >= Build.VERSION_CODES.S ->
-            dynamicLightColorScheme(context)
-        dark -> DarkColors
-        else -> LightColors
-    }
+fun LabExpenseTheme(
+    darkTheme: Boolean = isSystemInDarkTheme(),
+    content: @Composable () -> Unit
+) {
+    val colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme
 
     MaterialTheme(
-        colorScheme = colors,
-        typography = Typography(),
+        colorScheme = colorScheme,
+        typography = Typography,
         content = content
     )
 }
